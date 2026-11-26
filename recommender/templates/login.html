@@ -8,8 +8,7 @@
 
   <!-- ── Left panel: dark forest green with marketing copy ── -->
   <div class="auth-left">
-    <div class="auth-left-image"
-         style="background-image:url('{% static 'images/carousel4.png' %}');"></div>
+    <div class="auth-left-image" style="background-image:url('{% static 'images/carousel4.png' %}');"></div>
     <div class="auth-left-content">
       <h2>Welcome Back<br>to AgroSense</h2>
       <p>
@@ -40,14 +39,14 @@
 
       <!-- Error messages -->
       {% if messages %}
-        {% for message in messages %}
-          {% if message.tags == 'error' or message.tags == 'danger' %}
-            <div class="auth-error">
-              <i class="fa-solid fa-circle-exclamation"></i>
-              {{ message }}
-            </div>
-          {% endif %}
-        {% endfor %}
+      {% for message in messages %}
+      {% if message.tags == 'error' or message.tags == 'danger' %}
+      <div class="auth-error">
+        <i class="fa-solid fa-circle-exclamation"></i>
+        {{ message }}
+      </div>
+      {% endif %}
+      {% endfor %}
       {% endif %}
 
       <form method="post" id="loginForm" novalidate>
@@ -60,10 +59,8 @@
             <span class="input-group-text">
               <i class="fa-regular fa-envelope"></i>
             </span>
-            <input type="email" id="loginEmail" name="name"
-                   class="form-control"
-                   placeholder="your@email.com"
-                   autocomplete="email" required>
+            <input type="email" id="loginEmail" name="email" class="form-control" placeholder="your@email.com"
+              autocomplete="email" required>
           </div>
         </div>
 
@@ -74,13 +71,9 @@
             <span class="input-group-text">
               <i class="fa-solid fa-key"></i>
             </span>
-            <input type="password" id="pwd1" name="password"
-                   class="form-control"
-                   placeholder="Your password"
-                   autocomplete="current-password">
-            <button class="btn btn-pwd-toggle"
-                    type="button" id="togglePwd"
-                    title="Show / hide password">
+            <input type="password" id="pwd1" name="password" class="form-control" placeholder="Your password"
+              autocomplete="current-password">
+            <button class="btn btn-pwd-toggle" type="button" id="togglePwd" title="Show / hide password">
               <i class="fa-regular fa-eye"></i>
             </button>
           </div>
@@ -94,8 +87,7 @@
 
         <div class="text-center" style="font-size:.9rem;color:var(--text-muted);">
           New here?
-          <a href="{% url 'signup' %}" class="fw-700 text-decoration-none ms-1"
-             style="color:var(--accent);">
+          <a href="{% url 'signup' %}" class="fw-700 text-decoration-none ms-1" style="color:var(--accent);">
             <i class="fa-solid fa-user-plus me-1"></i>Create an account
           </a>
         </div>
